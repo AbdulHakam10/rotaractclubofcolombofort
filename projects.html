@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Rotaract Club of Colombo Fort</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- External CSS -->
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+  <!-- Custom Cursor Engine -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Ambient Glows -->
+  <div class="ambient-glow glow-top"></div>
+  <div class="ambient-glow glow-bottom"></div>
+
+  <!-- Background Reveal Engine -->
+  <div class="bg-layer">
+    <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?q=80&w=2000&auto=format&fit=crop" class="bg-image" id="bg-yla" alt="Youth Leadership Assembly">
+    <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?q=80&w=2000&auto=format&fit=crop" class="bg-image" id="bg-hope" alt="Project Hope Drive">
+    <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=2000&auto=format&fit=crop" class="bg-image" id="bg-charter" alt="14th Charter Installation">
+    <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?q=80&w=2000&auto=format&fit=crop" class="bg-image" id="bg-connect" alt="Global Youth Connect">
+    <div class="bg-dark-overlay"></div>
+    <div class="noise-overlay"></div>
+  </div>
+
+  <!-- Main Nav Bar -->
+  <header class="main-header" style="position: fixed; width: 100%; top: 0; z-index: 50;">
+    <nav class="navbar">
+      <a href="index.html" class="logo-link interactable">
+        <img src="images/Colombo Fort - White.png" alt="Rotaract Colombo Fort Logo" id="nav-logo">
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="interactable">Home</a></li>
+        <li><a href="about.html" class="interactable">About</a></li>
+        <li><a href="gallery.html" class="interactable">Gallery</a></li>
+        <li><a href="projects.html" class="active interactable">Projects</a></li>
+        <li><a href="#contact" class="interactable">Contact</a></li>
+      </ul>
+      <div class="nav-action">
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfnU0Pdt8LcGfrJix_ISvsrpf3ilc29vBkzAch-GRMwih5oig/viewform" target="_blank" rel="noopener noreferrer" class="btn-join interactable">Join Us</a>
+        <button class="hamburger interactable" id="hamburger" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul class="mobile-nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Main Archive Content Wrapper -->
+  <div class="archive-wrapper" id="archiveWrapper">
+    <main>
+      <!-- Hero -->
+      <section class="montage-hero">
+        <div class="container">
+          <span class="hero-tag">Rotaract Club of Colombo Fort</span>
+          <h1 class="hero-title">Featured <em>Projects</em></h1>
+          <p class="hero-subtitle">Explore our key avenues of service driving lasting community impact, professional development, and international understanding.</p>
+        </div>
+      </section>
+
+      <!-- Projects Spatial List -->
+      <section class="projects-list-section">
+        <div class="container">
+          <ul class="project-list">
+
+            <!-- Item 01 -->
+            <li class="project-item interactable" data-title="Youth Leadership Assembly" data-target="yla">
+              <div class="project-item-left">
+                <span class="project-num">01</span>
+                <h2 class="project-title" data-title="Youth Leadership Assembly">Youth Leadership Assembly</h2>
+              </div>
+              <div style="display: flex; align-items: center; gap: 2rem;">
+                <span class="project-category">Professional Development</span>
+                <div class="action-arrow">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </div>
+              </div>
+            </li>
+
+            <!-- Item 02 -->
+            <li class="project-item interactable" data-title="Project Hope Drive" data-target="hope">
+              <div class="project-item-left">
+                <span class="project-num">02</span>
+                <h2 class="project-title" data-title="Project Hope Drive">Project Hope Drive</h2>
+              </div>
+              <div style="display: flex; align-items: center; gap: 2rem;">
+                <span class="project-category">Community Service</span>
+                <div class="action-arrow">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </div>
+              </div>
+            </li>
+
+            <!-- Item 03 -->
+            <li class="project-item interactable" data-title="14th Charter Installation" data-target="charter">
+              <div class="project-item-left">
+                <span class="project-num">03</span>
+                <h2 class="project-title" data-title="14th Charter Installation">14th Charter Installation</h2>
+              </div>
+              <div style="display: flex; align-items: center; gap: 2rem;">
+                <span class="project-category">Club Service</span>
+                <div class="action-arrow">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </div>
+              </div>
+            </li>
+
+            <!-- Item 04 -->
+            <li class="project-item interactable" data-title="Global Youth Connect" data-target="connect">
+              <div class="project-item-left">
+                <span class="project-num">04</span>
+                <h2 class="project-title" data-title="Global Youth Connect">Global Youth Connect</h2>
+              </div>
+              <div style="display: flex; align-items: center; gap: 2rem;">
+                <span class="project-category">International Service</span>
+                <div class="action-arrow">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </div>
+              </div>
+            </li>
+
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="exact-footer">
+      <div class="footer-container">
+        <div class="footer-top-row">
+          <div class="footer-brand-col">
+            <div class="footer-logo-wrap">
+              <img src="images/Colombo Fort - White.png" alt="Rotaract Colombo Fort Logo" class="footer-brand-logo">
+            </div>
+            <p class="footer-mission-text">
+              Empowering young leaders to serve their communities, grow professionally, and drive sustainable change in RID 3220.
+            </p>
+          </div>
+          <div class="footer-contact-col">
+            <h3 class="footer-heading">Contact Us</h3>
+            <div class="contact-info-block">
+              <span class="info-label">Email:</span>
+              <a href="mailto:rccolombofort@gmail.com" class="info-val interactable">rccolombofort@gmail.com</a>
+            </div>
+            <div class="contact-info-block">
+              <span class="info-label">Phone:</span>
+              <a href="tel:+94775536605" class="info-val interactable">+94 77 553 6605</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-copyright-row">
+          <p>&copy; 2026 Rotaract Club of Colombo Fort. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Case Study Overlay -->
+  <div class="case-study-overlay" id="caseStudyOverlay">
+    <div class="case-study-content">
+      <span class="cs-tag" id="csCategory">Category</span>
+      <h2 class="cs-title" id="csTitle">Project Title</h2>
+      <p class="cs-body" id="csBody">Project details and narrative will load here dynamically...</p>
+      <button class="btn-close interactable" onclick="closeCaseStudy()">Close Archive</button>
+    </div>
+  </div>
+
+  <!-- GSAP Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+
+  <!-- Page Interactivity Engine -->
+  <script>
+    gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
+
+    /* 1. Custom Cursor Sync */
+    const cursorDot = document.getElementById('cursorDot');
+    const cursorRing = document.getElementById('cursorRing');
+    
+    window.addEventListener('mousemove', (e) => {
+      const posX = e.clientX;
+      const posY = e.clientY;
+      
+      cursorDot.style.transform = `translate(${posX}px, ${posY}px) translate(-50%, -50%)`;
+      
+      setTimeout(() => {
+        cursorRing.style.transform = `translate(${posX}px, ${posY}px) translate(-50%, -50%)`;
+      }, 40);
+    });
+
+    const interactables = document.querySelectorAll('.interactable');
+    interactables.forEach(el => {
+      el.addEventListener('mouseenter', () => document.body.classList.add('hover-active'));
+      el.addEventListener('mouseleave', () => document.body.classList.remove('hover-active'));
+    });
+
+    /* 2. Hover & Overlay Data Engine */
+    const projectData = {
+      yla: {
+        category: "Professional Development",
+        title: "Youth Leadership Assembly",
+        body: "A flagship conference engineered to equip emerging leaders with actionable modern management skills, executive delegation frameworks, and cross-industry leadership strategies designed for immediate institutional impact."
+      },
+      hope: {
+        category: "Community Service",
+        title: "Project Hope Drive",
+        body: "A targeted community development initiative providing educational infrastructure, vital learning resources, and structured mentorship programs to underprivileged rural schools across Sri Lanka."
+      },
+      charter: {
+        category: "Club Service",
+        title: "14th Charter Installation",
+        body: "Commemorating over a decade of community impact, recognizing key Rotaract leadership milestones, and formally inducting the incoming Board of Directors for the new Rotary year."
+      },
+      connect: {
+        category: "International Service",
+        title: "Global Youth Connect",
+        body: "Building international bridges and fostering cross-cultural collaboration by partnering with Rotaract clubs worldwide for knowledge exchanges, joint community service projects, and global networking."
+      }
+    };
+
+    const projectItems = document.querySelectorAll('.project-item');
+    const bgImages = document.querySelectorAll('.bg-image');
+    const archiveWrapper = document.getElementById('archiveWrapper');
+    const caseStudyOverlay = document.getElementById('caseStudyOverlay');
+
+    // Reveal background image on hover
+    projectItems.forEach(item => {
+      item.addEventListener('mouseenter', function() {
+        bgImages.forEach(img => img.classList.remove('active'));
+        const targetId = this.getAttribute('data-target');
+        const targetImg = document.getElementById(`bg-${targetId}`);
+        if(targetImg) targetImg.classList.add('active');
+      });
+
+      // Open detail view on click
+      item.addEventListener('click', function() {
+        const targetId = this.getAttribute('data-target');
+        const data = projectData[targetId];
+
+        if(data) {
+          document.getElementById('csCategory').innerText = data.category;
+          document.getElementById('csTitle').innerText = data.title;
+          document.getElementById('csBody').innerText = data.body;
+
+          archiveWrapper.classList.add('fade-out');
+          setTimeout(() => {
+            caseStudyOverlay.classList.add('visible');
+          }, 300);
+        }
+      });
+    });
+
+    function closeCaseStudy() {
+      caseStudyOverlay.classList.remove('visible');
+      setTimeout(() => {
+        archiveWrapper.classList.remove('fade-out');
+      }, 500);
+    }
+
+    /* 3. Navigation & Smooth Scroll */
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    
+    if (hamburger && mobileMenu) {
+      hamburger.addEventListener('click', () => {
+        hamburger.classList.toggle('active');
+        mobileMenu.classList.toggle('open');
+        document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+      });
+    }
+
+    document.querySelectorAll('a[href="#contact"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const targetFooter = document.getElementById('contact');
+        if (targetFooter) {
+          if (mobileMenu && mobileMenu.classList.contains('open')) {
+            hamburger.classList.remove('active');
+            mobileMenu.classList.remove('open');
+            document.body.style.overflow = '';
+          }
+          gsap.to(window, {
+            duration: 1.2,
+            scrollTo: { y: targetFooter, offsetY: 0 },
+            ease: 'power3.inOut'
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
